@@ -1,0 +1,52 @@
+.category-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  z-index: 1000;
+}
+.category-box {
+  width: 250px;
+  height: 100vh;
+  background-color: #fff;
+  border-radius: 0 10px 10px 0;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 15px;
+  z-index: 1001;
+  position: relative;
+  animation: slideIn 0.3s ease forwards;
+}
+.category-close {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  cursor: pointer;
+  color: #956d84;
+}
+.category-backdrop {
+  flex: 1;
+  background: rgba(0, 0, 0, 0.4);
+}
+@keyframes slideIn {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+.category-list ul li {
+  list-style: none;
+  color: #956d84;
+  display: flex;
+  font-size: 22px;
+}
+.category-list ul {
+  gap: 12px;
+}

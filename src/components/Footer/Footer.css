@@ -1,0 +1,224 @@
+.footer {
+  margin-top: 30px;
+  background-color: white;
+  width: 100%;
+}
+
+/* Верхняя часть футера */
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 30px 40px 25px;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 40px;
+}
+
+/* Бренд и логотип */
+.footer-brand {
+  flex-shrink: 0;
+}
+
+.footer-logo {
+  width: 200px;
+  height: auto;
+}
+
+/* Навигация */
+.footer-nav {
+  display: flex;
+  gap: 60px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  flex: 1;
+}
+
+.footer-nav-column {
+  min-width: 170px;
+}
+
+.footer-title {
+  font-size: 15px;
+  color: #956d84;
+  padding-bottom: 15px;
+  margin: 0;
+  font-weight: 600;
+}
+
+.footer-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-item {
+  font-size: 12px;
+  color: rgba(149, 109, 132, 1);
+  line-height: 26px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.footer-item:hover {
+  color: #7a4d6b;
+}
+
+/* Разделитель */
+.footer-divider {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  border-bottom: 1px solid #956d84;
+  opacity: 0.5;
+}
+
+/* Нижняя часть футера */
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 20px;
+}
+
+.footer-copyright {
+  color: #956d84;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* Способы оплаты */
+.footer-payment {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.payment-text {
+  color: #956d84;
+  font-size: 14px;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.payment-methods {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.payment-logo {
+  width: 80px;
+  height: auto;
+  object-fit: contain;
+  filter: grayscale(100%);
+  transition: all 0.3s ease;
+  opacity: 0.8;
+}
+
+.payment-logo:hover {
+  filter: grayscale(0%);
+  opacity: 1;
+}
+
+@media (max-width: 768px) {
+  .footer-top {
+    flex-direction: column;
+    padding: 25px 30px 20px;
+    gap: 30px;
+    text-align: center;
+  }
+
+  .footer-nav {
+    justify-content: center;
+    gap: 40px;
+    width: 100%;
+  }
+
+  .footer-nav-column {
+    min-width: 150px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px 30px;
+    text-align: center;
+  }
+
+  .footer-payment {
+    justify-content: center;
+  }
+
+  .payment-methods {
+    justify-content: center;
+  }
+
+  .payment-logo {
+    width: 70px;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-top {
+    padding: 20px 15px;
+    gap: 25px;
+  }
+
+  .footer-logo {
+    width: 160px;
+  }
+
+  .footer-nav {
+    flex-direction: column;
+    gap: 25px;
+    align-items: center;
+  }
+
+  .footer-nav-column {
+    width: 100%;
+    max-width: 250px;
+  }
+
+  .footer-title {
+    font-size: 16px;
+    padding-bottom: 12px;
+  }
+
+  .footer-item {
+    font-size: 13px;
+    line-height: 24px;
+  }
+
+  .footer-bottom {
+    padding: 15px;
+    gap: 15px;
+  }
+
+  .footer-copyright {
+    font-size: 13px;
+    text-align: center;
+  }
+
+  .footer-payment {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .payment-text {
+    font-size: 13px;
+  }
+
+  .payment-methods {
+    gap: 10px;
+  }
+
+  .payment-logo {
+    width: 60px;
+  }
+}

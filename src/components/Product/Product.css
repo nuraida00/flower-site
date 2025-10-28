@@ -1,0 +1,119 @@
+.card {
+  position: relative;
+  /* width: 279px; */
+  width: 280px;
+  background: #fdf3f6;
+  border: 1px solid #bf99ae;
+  border-radius: 12px;
+  padding: 16px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(225, 170, 170, 0.05);
+  transition: 0.3s;
+}
+
+.card:hover {
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.card-img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.sale-badge {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  background: #fff;
+  border: 1px dashed #e72222;
+  border-radius: 100%;
+  font-size: 14px;
+  font-weight: bold;
+  padding: 10px;
+}
+
+.heart-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: none;
+  border: none;
+  font-size: 22px;
+  color: #9b9b9b;
+  cursor: pointer;
+}
+
+.card-info {
+  margin-top: 12px;
+}
+
+.rating {
+  color: gold;
+  font-size: 16px;
+}
+.infoo{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.title {
+  color: #333333;
+  font-family: Museo Sans Cyrl;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 18px;
+  text-align: left;
+  width: 140px;
+  height: 52px;
+}
+
+.price {
+  margin: 8px 0;
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: #999;
+  margin-right: 6px;
+}
+
+.new-price {
+  
+  color: #956D84;
+  
+  font-weight: bold;
+}
+
+.order-btn {
+  width: 100%;
+  background-color: #956d84;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 0;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.order-btn:hover {
+  background: rgb(194, 138, 170);
+}
+
+.quick-btn {
+  width: 100%;
+  margin-top: 8px;
+  background: #f5f3f5;
+  color: #888;
+  border: none;
+  border-radius: 6px;
+  padding: 9px 0;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+
+
+

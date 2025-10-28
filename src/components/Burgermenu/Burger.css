@@ -1,0 +1,83 @@
+
+.burger-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  z-index: 1000;
+}
+
+/* Само меню */
+.burger-box {
+  width: 250px;
+  height: 100vh;
+  /* height: 300px; */
+  background-color: #fff;
+  border-radius: 0 10px 10px 0;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 15px;
+  z-index: 1001;
+  position: relative;
+  animation: slideIn 0.3s ease forwards;
+}
+
+/* Кнопка закрытия */
+.burger-close {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  cursor: pointer;
+  color: #956d84;
+}
+
+/* Фон */
+.burger-backdrop {
+  flex: 1;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+/* Анимация */
+@keyframes slideIn {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+/* Остальные твои стили */
+.social-icons ul li {
+  list-style: none;
+  color: #956d84;
+  font-size: 22px;
+}
+
+.social-icons ul {
+  display: flex;
+  gap: 12px;
+}
+
+select {
+  width: 180px;
+  height: 35px;
+  background-color: #fdf3f6;
+  border-radius: 10px;
+  outline: none;
+  border: none;
+  color: #956d84;
+  font-size: 16px;
+  padding: 0 5px;
+}
+
+a {
+  text-decoration: none;
+  color: #956d84;
+  font-size: 20px;
+}

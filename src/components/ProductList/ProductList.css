@@ -1,0 +1,76 @@
+/* .grid-card{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 10px;
+
+    @media (max-width:1268px) {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+}
+.product-list{
+    padding: 0px 0px ;
+}
+
+ */
+
+
+
+ /* Контейнер со списком продуктов */
+.product-list {
+  overflow-x: auto;            /* Горизонтальный скролл */
+  overflow-y: hidden;          /* Без вертикального скролла */
+  scroll-behavior: smooth;     /* Плавная прокрутка */
+  scrollbar-width: none;       /* Скрываем скроллбар в Firefox */
+}
+
+/* Скрываем скроллбар в Chrome / Safari */
+.product-list::-webkit-scrollbar {
+  display: none;
+}
+
+/* Контейнер с карточками */
+.grid-card {
+  display: flex;               /* Размещаем карточки в ряд */
+  gap: 16px;                   /* Расстояние между карточками */
+  flex-wrap: nowrap;           /* Не переносим на новую строку */
+  padding: 16px 0;             /* Вертикальные отступы */
+  position: relative;
+}
+
+/* Отступы по бокам с помощью псевдо-элементов */
+.grid-card::before,
+.grid-card::after {
+  content: "";
+  flex: 0 0 16px;
+}
+
+/* Карточка продукта */
+.card {
+  flex: 0 0 auto;              /* Фиксируем ширину, чтобы карточки не сжимались */
+  width: 280px;                /* Ширина карточки */
+}
+
+/* Дополнительные стили для кастомного скролла, если решишь вернуть */
+.product-list.custom-scroll::-webkit-scrollbar {
+  height: 8px;
+}
+
+.product-list.custom-scroll::-webkit-scrollbar-thumb {
+  background-color: #c0a0b0;
+  border-radius: 4px;
+}
+
+.product-list.custom-scroll::-webkit-scrollbar-track {
+  background: #f3e9ee;
+}
+
+/* Адаптация под экраны поменьше */
+@media (max-width: 1268px) {
+  .grid-card {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
